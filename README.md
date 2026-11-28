@@ -27,6 +27,7 @@ reaches your iPhone, then a one-time €9.99 license (up to 2 Macs, 30-day refun
 
 - Website (EN / FR / JA): <https://notiferry.com> · <https://notiferry.com/fr> · <https://notiferry.com/ja>
 - Setup guide: <https://notiferry.com/mac-notifications-on-iphone>
+- Open-source MCP server & Claude Code plugin (`notiferry-mcp`): <https://github.com/n2ctech/notiferry-mcp>
 - Claude Code, Cursor & Codex notifications: <https://notiferry.com/claude-code-notifications-on-iphone> · <https://notiferry.com/cursor-and-codex-notifications-on-iphone>
 - Xcode build, `terminal-notifier`, and `osascript` workflows: <https://notiferry.com/xcode-build-notifications-on-iphone> · <https://notiferry.com/terminal-notifier-to-iphone>
 - ntfy on macOS, iPhone, Apple Watch & self-hosted HTTPS: <https://notiferry.com/ntfy-macos-notifications> · <https://notiferry.com/ntfy-apple-watch-notifications-from-mac> · <https://notiferry.com/self-hosted-ntfy-macos-notifications>
