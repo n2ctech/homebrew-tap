@@ -1,6 +1,6 @@
 cask "loudwalk" do
-  version "0.4.16,29"
-  sha256 "7563caf30fad63fd81cd0b26e7e119b97acb0c4e8e0458f6cbee1827588a9c27"
+  version "0.4.17,30"
+  sha256 "52a9092f291c4197dbd413c2db5419245e15f3b7aa1773908fcc2d3dd4be01ab"
 
   url "https://downloads.loudwalk.app/releases/#{version.csv.first}-#{version.csv.second}/Loudwalk-#{version.csv.first}-#{version.csv.second}.zip"
   name "Loudwalk"
